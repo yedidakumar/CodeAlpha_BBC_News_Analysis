@@ -1,4 +1,4 @@
-# BBC-News-Analysis
+# CodeAlpha_BBC_News_Analysis
 
 ## Project Overview
 This project focuses on BBC News headline web scraping, Exploratory Data Analysis (EDA), and data visualization using Python.
