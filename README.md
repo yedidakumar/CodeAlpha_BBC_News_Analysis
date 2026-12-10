@@ -1,2 +1,2 @@
 # BBC-News-Analysis
-BBC News Headlines Web Scraping, EDA ad Data Visualization using Python
+BBC News Headlines Web Scraping, EDA and Data Visualization using Python
