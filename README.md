@@ -14,7 +14,7 @@ This project focuses on BBC News headline web scraping, Exploratory Data Analysi
 - Microsoft Excel
 
 ## Project Files
-- `BBC_News_Analysis.ipynb` – Python code and analysis.
+- `BBC_News_Analysis (1).ipynb` – Python code and analysis.
 - `bbc_news_final.xls` – Final dataset.
 - `.gitignore` – Files excluded from Git tracking.
 - `LICENSE` – MIT License.
